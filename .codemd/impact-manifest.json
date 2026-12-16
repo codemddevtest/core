@@ -1,0 +1,377 @@
+{
+  "base_sha": "396cfcc9717e7cfe7d9bfe357ae8be98dd5589f8",
+  "change_source": "compare",
+  "changed_component_count": 3,
+  "changed_components": [
+    "[root]",
+    "homeassistant",
+    "tests"
+  ],
+  "changed_file_count": 81,
+  "changed_function_count": 45,
+  "changed_functions": [
+    "homeassistant.components.aerosmart.config_flow.AerosmartConfigFlow._async_probe",
+    "homeassistant.components.aerosmart.sensor.AerosmartHeatPumpStatusEnd.native_value",
+    "homeassistant.components.apple_tv.AppleTVManager._connect",
+    "homeassistant.components.apple_tv.AppleTVManager._log_unavailable",
+    "homeassistant.components.apple_tv.AppleTVManager._scan",
+    "homeassistant.components.apple_tv.AppleTVManager.connect_once",
+    "homeassistant.components.apple_tv.AppleTVManager.connection_lost",
+    "homeassistant.components.duotecno.async_setup_entry",
+    "homeassistant.components.ezviz.switch.EzvizLocalRtspSwitch.available",
+    "homeassistant.components.ezviz.switch.EzvizLocalRtspSwitch.turn_off",
+    "homeassistant.components.ezviz.switch.EzvizLocalRtspSwitch.turn_on",
+    "homeassistant.components.ezviz.switch.EzvizLocalRtspSwitch.update",
+    "homeassistant.components.ezviz.switch.async_setup_entry",
+    "homeassistant.components.google_assistant.report_state.async_enable_report_state",
+    "homeassistant.components.google_generative_ai_conversation.entity.GoogleGenerativeAILLMBaseEntity._async_handle_chat_log",
+    "homeassistant.components.isy994.async_remove_config_entry_device",
+    "homeassistant.components.isy994.util._async_cleanup_devices",
+    "homeassistant.components.isy994.util._async_cleanup_entities",
+    "homeassistant.components.isy994.util._async_cleanup_registry_entries",
+    "homeassistant.components.isy994.util._current_device_identifiers",
+    "homeassistant.components.kodi.async_setup_entry",
+    "homeassistant.components.marketplace.update.RepositoryUpdateEntity.async_install",
+    "homeassistant.components.matter.switch.MatterEvseChargingSwitch.async_turn_on",
+    "homeassistant.components.myuplink.helpers.skip_entity",
+    "homeassistant.components.nmap_tracker.NmapDeviceScanner.async_setup",
+    "homeassistant.components.nmap_tracker.async_setup_entry",
+    "homeassistant.components.satel_integra.coordinator.SatelIntegraZonesCoordinator.zones_update_callback",
+    "homeassistant.components.sleepiq.coordinator.SleepIQPauseUpdateCoordinator._async_setup",
+    "homeassistant.components.sleepiq.coordinator.SleepIQPauseUpdateCoordinator._async_update_data",
+    "homeassistant.components.sleepiq.number.async_setup_entry",
+    "homeassistant.components.tado.config_flow.OptionsFlowHandler.async_step_init",
+    "homeassistant.components.telegram_bot.services._build_targets",
+    "homeassistant.components.tuya.sensor._indexed_energy_data",
+    "homeassistant.components.vesync.async_setup_entry",
+    "tests.components.ezviz.conftest.lan_services_state",
+    "tests.components.ezviz.conftest.lan_write_response",
+    "tests.components.ezviz.conftest.mock_lan_client",
+    "tests.components.kodi.conftest.mock_connection",
+    "tests.components.kodi.conftest.mock_connection.subscribe",
+    "tests.components.kodi.conftest.mock_connection.subscribe.dispatch",
+    "tests.components.kodi.conftest.mock_connection.subscribe.unsubscribe",
+    "tests.components.nmap_tracker.conftest.blocked_scan",
+    "tests.components.nmap_tracker.conftest.blocked_scan.scan_without_client",
+    "tests.components.nmap_tracker.conftest.overlapping_entry",
+    "tests.components.sleepiq.conftest.mock_bed"
+  ],
+  "deploy_targets": [],
+  "head_sha": "95196c0d666fd1074ba773a99cc0a34630d4cfae",
+  "impacted_test_count": 19,
+  "impacted_tests": [
+    "packages/pylint-homeassistant/pylint_homeassistant/checkers/tests/direct_async_setup_entry.py",
+    "tests/components/acaia/test_sensor.py",
+    "tests/components/aerosmart/test_config_flow.py",
+    "tests/components/aerosmart/test_sensor.py",
+    "tests/components/apple_tv/test_init.py",
+    "tests/components/balboa/test_switch.py",
+    "tests/components/cloud/test_ai_task.py",
+    "tests/components/cloud/test_google_config.py",
+    "tests/components/duotecno/test_init.py",
+    "tests/components/ezviz/test_switch.py",
+    "tests/components/goodwe/test_number.py",
+    "tests/components/liebherr/test_init.py",
+    "tests/components/myuplink/test_helpers.py",
+    "tests/components/silla_prism/test_config_flow.py",
+    "tests/components/template/test_config_flow.py",
+    "tests/components/update/test_init.py",
+    "tests/helpers/test_update_coordinator.py",
+    "tests/pylint/config_flow/test_flow_call_in_try.py",
+    "tests/test_const.py"
+  ],
+  "lists_truncated": false,
+  "reason": "Some changed source files have no confirmed impacted test; run the repository's full test suite.",
+  "requires_full_suite": true,
+  "schema_version": 1,
+  "test_selection": [
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/aerosmart/config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/silla_prism/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/aerosmart/sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/acaia/test_sensor.py"
+    },
+    {
+      "changed_file_count": 4,
+      "changed_files": [
+        "homeassistant/components/duotecno/__init__.py",
+        "homeassistant/components/kodi/__init__.py",
+        "homeassistant/components/nmap_tracker/__init__.py",
+        "homeassistant/components/vesync/__init__.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "packages/pylint-homeassistant/pylint_homeassistant/checkers/tests/direct_async_setup_entry.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/ezviz/switch.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/template/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 2,
+      "changed_files": [
+        "homeassistant/components/goodwe/const.py",
+        "homeassistant/components/tuya/const.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "file_convention"
+      ],
+      "test_file": "tests/test_const.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/google_assistant/report_state.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/cloud/test_google_config.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/google_generative_ai_conversation/entity.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/cloud/test_ai_task.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/kodi/const.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "file_convention"
+      ],
+      "test_file": "tests/test_const.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/marketplace/update.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/update/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/matter/switch.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/balboa/test_switch.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/myuplink/helpers.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/myuplink/test_helpers.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/sleepiq/coordinator.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/helpers/test_update_coordinator.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/sleepiq/number.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/liebherr/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "homeassistant/components/tado/config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/pylint/config_flow/test_flow_call_in_try.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/aerosmart/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/aerosmart/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/aerosmart/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/aerosmart/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/apple_tv/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/apple_tv/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/duotecno/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/duotecno/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/ezviz/test_switch.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/ezviz/test_switch.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/goodwe/test_number.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/goodwe/test_number.py"
+    }
+  ],
+  "unresolved_file_count": 41,
+  "unresolved_files": [
+    "homeassistant/components/aerosmart/coordinator.py",
+    "homeassistant/components/apple_tv/__init__.py",
+    "homeassistant/components/goodwe/number.py",
+    "homeassistant/components/goodwe/switch.py",
+    "homeassistant/components/homematicip_cloud/sensor.py",
+    "homeassistant/components/isy994/__init__.py",
+    "homeassistant/components/isy994/util.py",
+    "homeassistant/components/kodi/connection.py",
+    "homeassistant/components/kodi/diagnostics.py",
+    "homeassistant/components/kodi/media_player.py",
+    "homeassistant/components/kodi/notify.py",
+    "homeassistant/components/satel_integra/binary_sensor.py",
+    "homeassistant/components/satel_integra/coordinator.py",
+    "homeassistant/components/telegram_bot/services.py",
+    "homeassistant/components/tuya/sensor.py",
+    "homeassistant/components/zwave_js/migrate.py",
+    "homeassistant/components/zwave_js/sensor.py",
+    "tests/components/ezviz/conftest.py",
+    "tests/components/goodwe/test_switch.py",
+    "tests/components/google_assistant/test_report_state.py",
+    "tests/components/google_generative_ai_conversation/test_conversation.py",
+    "tests/components/homematicip_cloud/test_sensor.py",
+    "tests/components/isy994/test_init.py",
+    "tests/components/kodi/conftest.py",
+    "tests/components/kodi/test_init.py",
+    "tests/components/kodi/test_media_player.py",
+    "tests/components/marketplace/test_update.py",
+    "tests/components/matter/test_switch.py",
+    "tests/components/myuplink/test_helpers.py",
+    "tests/components/myuplink/test_number.py",
+    "tests/components/nmap_tracker/conftest.py",
+    "tests/components/nmap_tracker/test_device_tracker.py",
+    "tests/components/nmap_tracker/test_init.py",
+    "tests/components/satel_integra/test_binary_sensor.py",
+    "tests/components/sleepiq/conftest.py",
+    "tests/components/sleepiq/test_init.py",
+    "tests/components/sleepiq/test_number.py",
+    "tests/components/tado/test_config_flow.py",
+    "tests/components/telegram_bot/test_telegram_bot.py",
+    "tests/components/vesync/test_init.py",
+    "tests/components/zwave_js/test_sensor.py"
+  ]
+}
