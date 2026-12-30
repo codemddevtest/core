@@ -1,0 +1,282 @@
+[
+ {
+  "id": "homeassistant/components/airvisual_pro/entity.py::AirVisualProEntity.device_info",
+  "path": "homeassistant/components/airvisual_pro/entity.py",
+  "qualname": "AirVisualProEntity.device_info",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/airvisual_pro/sensor.py::AirVisualProSensor.native_value",
+  "path": "homeassistant/components/airvisual_pro/sensor.py",
+  "qualname": "AirVisualProSensor.native_value",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/asuswrt/helpers.py::rename",
+  "path": "homeassistant/components/asuswrt/helpers.py",
+  "qualname": "rename",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/asuswrt/sensor.py::AsusWrtSensor.native_value",
+  "path": "homeassistant/components/asuswrt/sensor.py",
+  "qualname": "AsusWrtSensor.native_value",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/calendar/__init__.py::async_setup",
+  "path": "homeassistant/components/calendar/__init__.py",
+  "qualname": "async_setup",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/calendar/__init__.py::async_setup_entry",
+  "path": "homeassistant/components/calendar/__init__.py",
+  "qualname": "async_setup_entry",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/calendar/__init__.py::async_unload_entry",
+  "path": "homeassistant/components/calendar/__init__.py",
+  "qualname": "async_unload_entry",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/calendar/helper.py::has_timezone.validate",
+  "path": "homeassistant/components/calendar/helper.py",
+  "qualname": "has_timezone.validate",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/cloud/llm.py::GetStatusTool.async_call",
+  "path": "homeassistant/components/cloud/llm.py",
+  "qualname": "GetStatusTool.async_call",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/cloud/llm.py::async_get_tools",
+  "path": "homeassistant/components/cloud/llm.py",
+  "qualname": "async_get_tools",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/config/llm.py::GetConfigEntriesTool.async_call",
+  "path": "homeassistant/components/config/llm.py",
+  "qualname": "GetConfigEntriesTool.async_call",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/config/llm.py::async_get_tools",
+  "path": "homeassistant/components/config/llm.py",
+  "qualname": "async_get_tools",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/control4/climate.py::Control4Climate.async_set_hvac_mode",
+  "path": "homeassistant/components/control4/climate.py",
+  "qualname": "Control4Climate.async_set_hvac_mode",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/control4/climate.py::Control4Climate.async_set_temperature",
+  "path": "homeassistant/components/control4/climate.py",
+  "qualname": "Control4Climate.async_set_temperature",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/control4/climate.py::Control4Climate.available",
+  "path": "homeassistant/components/control4/climate.py",
+  "qualname": "Control4Climate.available",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/control4/climate.py::Control4Climate.fan_mode",
+  "path": "homeassistant/components/control4/climate.py",
+  "qualname": "Control4Climate.fan_mode",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/control4/climate.py::Control4Climate.hvac_mode",
+  "path": "homeassistant/components/control4/climate.py",
+  "qualname": "Control4Climate.hvac_mode",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/conversation/chat_log.py::ChatLog.async_add_assistant_content",
+  "path": "homeassistant/components/conversation/chat_log.py",
+  "qualname": "ChatLog.async_add_assistant_content",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/conversation/chat_log.py::ChatLog.async_add_assistant_content_without_tools",
+  "path": "homeassistant/components/conversation/chat_log.py",
+  "qualname": "ChatLog.async_add_assistant_content_without_tools",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/conversation/chat_log.py::ChatLog.async_add_delta_content_stream",
+  "path": "homeassistant/components/conversation/chat_log.py",
+  "qualname": "ChatLog.async_add_delta_content_stream",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/conversation/chat_log.py::ChatLog.async_add_user_content",
+  "path": "homeassistant/components/conversation/chat_log.py",
+  "qualname": "ChatLog.async_add_user_content",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/conversation/chat_log.py::ChatLog.async_provide_llm_data",
+  "path": "homeassistant/components/conversation/chat_log.py",
+  "qualname": "ChatLog.async_provide_llm_data",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/daikin/config_flow.py::FlowHandler.async_step_user",
+  "path": "homeassistant/components/daikin/config_flow.py",
+  "qualname": "FlowHandler.async_step_user",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/daikin/config_flow.py::FlowHandler.schema",
+  "path": "homeassistant/components/daikin/config_flow.py",
+  "qualname": "FlowHandler.schema",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/dormakaba_dkey/__init__.py::async_setup_entry",
+  "path": "homeassistant/components/dormakaba_dkey/__init__.py",
+  "qualname": "async_setup_entry",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/dormakaba_dkey/__init__.py::async_unload_entry",
+  "path": "homeassistant/components/dormakaba_dkey/__init__.py",
+  "qualname": "async_unload_entry",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/dynalite/config_flow.py::DynaliteFlowHandler.async_step_reconfigure",
+  "path": "homeassistant/components/dynalite/config_flow.py",
+  "qualname": "DynaliteFlowHandler.async_step_reconfigure",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/dynalite/config_flow.py::DynaliteFlowHandler.async_step_user",
+  "path": "homeassistant/components/dynalite/config_flow.py",
+  "qualname": "DynaliteFlowHandler.async_step_user",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/dynalite/panel.py::get_dynalite_config",
+  "path": "homeassistant/components/dynalite/panel.py",
+  "qualname": "get_dynalite_config",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/dynalite/panel.py::save_dynalite_config",
+  "path": "homeassistant/components/dynalite/panel.py",
+  "qualname": "save_dynalite_config",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/dynalite/panel.py::async_register_dynalite_frontend",
+  "path": "homeassistant/components/dynalite/panel.py",
+  "qualname": "async_register_dynalite_frontend",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/dynalite/services.py::async_setup_services",
+  "path": "homeassistant/components/dynalite/services.py",
+  "qualname": "async_setup_services",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/emby/__init__.py::async_setup_entry",
+  "path": "homeassistant/components/emby/__init__.py",
+  "qualname": "async_setup_entry",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/emby/__init__.py::async_unload_entry",
+  "path": "homeassistant/components/emby/__init__.py",
+  "qualname": "async_unload_entry",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/emby/config_flow.py::EmbyConfigFlow.async_step_reauth",
+  "path": "homeassistant/components/emby/config_flow.py",
+  "qualname": "EmbyConfigFlow.async_step_reauth",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/emby/config_flow.py::EmbyConfigFlow.async_step_user",
+  "path": "homeassistant/components/emby/config_flow.py",
+  "qualname": "EmbyConfigFlow.async_step_user",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/esphome/assist_satellite.py::EsphomeAssistSatellite._send_tts_audio",
+  "path": "homeassistant/components/esphome/assist_satellite.py",
+  "qualname": "EsphomeAssistSatellite._send_tts_audio",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/esphome/assist_satellite.py::EsphomeAssistSatellite._stream_tts_audio",
+  "path": "homeassistant/components/esphome/assist_satellite.py",
+  "qualname": "EsphomeAssistSatellite._stream_tts_audio",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/esphome/assist_satellite.py::EsphomeAssistSatellite._wake_word_audio_wanted",
+  "path": "homeassistant/components/esphome/assist_satellite.py",
+  "qualname": "EsphomeAssistSatellite._wake_word_audio_wanted",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "homeassistant/components/esphome/assist_satellite.py::EsphomeAssistSatellite.async_get_configuration",
+  "path": "homeassistant/components/esphome/assist_satellite.py",
+  "qualname": "EsphomeAssistSatellite.async_get_configuration",
+  "role": "changed",
+  "features": []
+ }
+]

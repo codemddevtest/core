@@ -1,0 +1,1966 @@
+{
+  "base_sha": "8801495cb3263e7db402edab7927b18628963fc8",
+  "change_source": "git_trees",
+  "changed_component_count": 4,
+  "changed_components": [
+    "[root]",
+    "benchmarks",
+    "homeassistant",
+    "tests"
+  ],
+  "changed_file_count": 341,
+  "changed_function_count": 476,
+  "changed_functions": [
+    "homeassistant.components.airvisual_pro.entity.AirVisualProEntity.device_info",
+    "homeassistant.components.airvisual_pro.sensor.AirVisualProSensor.native_value",
+    "homeassistant.components.asuswrt.helpers.rename",
+    "homeassistant.components.asuswrt.sensor.AsusWrtSensor.native_value",
+    "homeassistant.components.calendar.async_setup",
+    "homeassistant.components.calendar.async_setup_entry",
+    "homeassistant.components.calendar.async_unload_entry",
+    "homeassistant.components.calendar.helper.has_timezone.validate",
+    "homeassistant.components.cloud.llm.GetStatusTool.async_call",
+    "homeassistant.components.cloud.llm.async_get_tools",
+    "homeassistant.components.config.llm.GetConfigEntriesTool.async_call",
+    "homeassistant.components.config.llm.async_get_tools",
+    "homeassistant.components.control4.climate.Control4Climate.async_set_hvac_mode",
+    "homeassistant.components.control4.climate.Control4Climate.async_set_temperature",
+    "homeassistant.components.control4.climate.Control4Climate.available",
+    "homeassistant.components.control4.climate.Control4Climate.fan_mode",
+    "homeassistant.components.control4.climate.Control4Climate.hvac_mode",
+    "homeassistant.components.conversation.chat_log.ChatLog.async_add_assistant_content",
+    "homeassistant.components.conversation.chat_log.ChatLog.async_add_assistant_content_without_tools",
+    "homeassistant.components.conversation.chat_log.ChatLog.async_add_delta_content_stream",
+    "homeassistant.components.conversation.chat_log.ChatLog.async_add_user_content",
+    "homeassistant.components.conversation.chat_log.ChatLog.async_provide_llm_data",
+    "homeassistant.components.daikin.config_flow.FlowHandler.async_step_user",
+    "homeassistant.components.daikin.config_flow.FlowHandler.schema",
+    "homeassistant.components.dormakaba_dkey.async_setup_entry",
+    "homeassistant.components.dormakaba_dkey.async_unload_entry",
+    "homeassistant.components.dynalite.config_flow.DynaliteFlowHandler.async_step_reconfigure",
+    "homeassistant.components.dynalite.config_flow.DynaliteFlowHandler.async_step_user",
+    "homeassistant.components.dynalite.panel.async_register_dynalite_frontend",
+    "homeassistant.components.dynalite.panel.get_dynalite_config",
+    "homeassistant.components.dynalite.panel.save_dynalite_config",
+    "homeassistant.components.dynalite.services.async_setup_services",
+    "homeassistant.components.emby.async_setup_entry",
+    "homeassistant.components.emby.async_unload_entry",
+    "homeassistant.components.emby.config_flow.EmbyConfigFlow.async_step_reauth",
+    "homeassistant.components.emby.config_flow.EmbyConfigFlow.async_step_user",
+    "homeassistant.components.esphome.assist_satellite.EsphomeAssistSatellite._send_tts_audio",
+    "homeassistant.components.esphome.assist_satellite.EsphomeAssistSatellite._stream_tts_audio",
+    "homeassistant.components.esphome.assist_satellite.EsphomeAssistSatellite._wake_word_audio_wanted",
+    "homeassistant.components.esphome.assist_satellite.EsphomeAssistSatellite.async_get_configuration",
+    "homeassistant.components.esphome.assist_satellite.EsphomeAssistSatellite.async_set_configuration",
+    "homeassistant.components.esphome.ffmpeg_proxy.FFmpegConvertResponse._collect_ffmpeg_stderr",
+    "homeassistant.components.esphome.ffmpeg_proxy.async_create_proxy_url",
+    "homeassistant.components.esphome.media_player.EsphomeMediaPlayer.async_browse_media",
+    "homeassistant.components.esphome.media_player.EsphomeMediaPlayer.async_clear_playlist",
+    "homeassistant.components.esphome.media_player.EsphomeMediaPlayer.async_media_pause",
+    "homeassistant.components.esphome.media_player.EsphomeMediaPlayer.async_media_play",
+    "homeassistant.components.esphome.media_player.EsphomeMediaPlayer.async_media_stop",
+    "homeassistant.components.growatt_server.async_setup",
+    "homeassistant.components.growatt_server.async_setup_entry",
+    "homeassistant.components.growatt_server.async_unload_entry",
+    "homeassistant.components.growatt_server.coordinator.GrowattCoordinator.read_ac_charge_times",
+    "homeassistant.components.growatt_server.coordinator.GrowattCoordinator.read_ac_discharge_times",
+    "homeassistant.components.growatt_server.coordinator.GrowattCoordinator.read_time_segments",
+    "homeassistant.components.growatt_server.coordinator.GrowattCoordinator.update_time_segment",
+    "homeassistant.components.hassio.coordinator.SupervisorIssuesCoordinator.issues",
+    "homeassistant.components.hassio.coordinator.SupervisorIssuesCoordinator.subscribe",
+    "homeassistant.components.hassio.coordinator.SupervisorIssuesCoordinator.unhealthy_reasons",
+    "homeassistant.components.hassio.coordinator.SupervisorIssuesCoordinator.unsupported_reasons",
+    "homeassistant.components.hassio.coordinator.get_issues_info",
+    "homeassistant.components.hassio.discovery.HassIODiscovery.post",
+    "homeassistant.components.hassio.repairs.SupervisorIssueRepairFlow.async_step_init",
+    "homeassistant.components.hassio.repairs.SupervisorIssueRepairFlow.description_placeholders",
+    "homeassistant.components.hassio.repairs.SupervisorIssueRepairFlow.issue",
+    "homeassistant.components.hassio.repairs.async_create_fix_flow",
+    "homeassistant.components.hassio.websocket_api.async_load_websocket_api",
+    "homeassistant.components.hassio.websocket_api.websocket_subscribe",
+    "homeassistant.components.hassio.websocket_api.websocket_subscribe.forward_messages",
+    "homeassistant.components.hassio.websocket_api.websocket_supervisor_api",
+    "homeassistant.components.hassio.websocket_api.websocket_supervisor_event",
+    "homeassistant.components.homekit.accessories.HomeAccessory.async_stop",
+    "homeassistant.components.homekit.accessories.HomeAccessory.available",
+    "homeassistant.components.homekit.accessories.HomeAccessory.stop",
+    "homeassistant.components.homekit.accessories.get_accessory",
+    "homeassistant.components.homekit.logbook.async_describe_events",
+    "homeassistant.components.homekit.type_media_players.MediaPlayer.__init__",
+    "homeassistant.components.homekit.type_media_players.MediaPlayer.generate_service_name",
+    "homeassistant.components.homekit.type_media_players.MediaPlayer.generated_configured_name",
+    "homeassistant.components.homekit.type_media_players.MediaPlayer.set_on_off",
+    "homeassistant.components.homekit.type_media_players.MediaPlayer.set_play_pause",
+    "homeassistant.components.homekit.type_remotes.RemoteInputSelectAccessory.__init__",
+    "homeassistant.components.homekit.type_remotes.RemoteInputSelectAccessory._get_mapped_sources",
+    "homeassistant.components.homekit.type_remotes.RemoteInputSelectAccessory._get_ordered_source_list_from_state",
+    "homeassistant.components.homekit.type_remotes.RemoteInputSelectAccessory.set_input_source",
+    "homeassistant.components.homekit.type_remotes.RemoteInputSelectAccessory.set_on_off",
+    "homeassistant.components.homematicip_cloud.binary_sensor.HomematicipCloudConnectionSensor.available",
+    "homeassistant.components.homematicip_cloud.binary_sensor.HomematicipCloudConnectionSensor.device_info",
+    "homeassistant.components.homematicip_cloud.binary_sensor.HomematicipCloudConnectionSensor.icon",
+    "homeassistant.components.homematicip_cloud.binary_sensor.HomematicipSimpleBinarySensor.unique_id",
+    "homeassistant.components.honeywell.climate.HoneywellUSThermostat.async_added_to_hass",
+    "homeassistant.components.honeywell.climate.HoneywellUSThermostat.async_set_hvac_mode",
+    "homeassistant.components.honeywell.climate.HoneywellUSThermostat.async_set_temperature",
+    "homeassistant.components.honeywell.climate.HoneywellUSThermostat.fan_mode",
+    "homeassistant.components.honeywell.climate.HoneywellUSThermostat.hvac_mode",
+    "homeassistant.components.http.llm.ListIpBansTool.async_call",
+    "homeassistant.components.http.llm.async_get_tools",
+    "homeassistant.components.huawei_lte.Router.cleanup",
+    "homeassistant.components.huawei_lte.Router.update",
+    "homeassistant.components.huawei_lte.async_setup",
+    "homeassistant.components.huawei_lte.async_setup_entry",
+    "homeassistant.components.huawei_lte.async_unload_entry",
+    "homeassistant.components.icloud.coordinator.IcloudCalendarCoordinator._async_update_data",
+    "homeassistant.components.icloud.coordinator.IcloudRemindersCoordinator.reminders",
+    "homeassistant.components.icloud.coordinator._is_pcs_access_error",
+    "homeassistant.components.icloud.coordinator._is_zone_not_found_error",
+    "homeassistant.components.lametric.notify.LaMetricNotifyEntity.async_send_message",
+    "homeassistant.components.lametric.notify.async_get_service",
+    "homeassistant.components.lametric.notify.async_setup_entry",
+    "homeassistant.components.lametric.services.async_setup_services",
+    "homeassistant.components.lektrico.sensor.LektricoSensor.native_value",
+    "homeassistant.components.libresync._device_updater.update",
+    "homeassistant.components.libresync.async_setup_entry",
+    "homeassistant.components.libresync.async_unload_entry",
+    "homeassistant.components.libresync.diagnostics.async_get_config_entry_diagnostics",
+    "homeassistant.components.logbook.helpers.async_log_entry",
+    "homeassistant.components.logbook.helpers.log_entry",
+    "homeassistant.components.logbook.processor.ContextAugmenter.augment",
+    "homeassistant.components.logbook.processor.ContextAugmenter.get_context",
+    "homeassistant.components.logbook.processor.EventProcessor.get_events",
+    "homeassistant.components.logbook.processor.EventProcessor.humanify",
+    "homeassistant.components.lyngdorf.diagnostics.async_get_config_entry_diagnostics",
+    "homeassistant.components.lyngdorf.media_player.LyngdorfMainDevice.async_media_next_track",
+    "homeassistant.components.lyngdorf.media_player.LyngdorfMainDevice.async_media_pause",
+    "homeassistant.components.lyngdorf.media_player.LyngdorfMainDevice.async_media_previous_track",
+    "homeassistant.components.lyngdorf.media_player.LyngdorfMainDevice.async_media_seek",
+    "homeassistant.components.lyngdorf.media_player.LyngdorfMainDevice.async_select_sound_mode",
+    "homeassistant.components.lyngdorf.select.LyngdorfSelect.async_select_option",
+    "homeassistant.components.lyngdorf.select.LyngdorfSelect.current_option",
+    "homeassistant.components.lyngdorf.select.LyngdorfSelect.options",
+    "homeassistant.components.lyngdorf.sensor.LyngdorfSensor.options",
+    "homeassistant.components.lyngdorf.sensor.async_setup_entry",
+    "homeassistant.components.marketplace.async_setup",
+    "homeassistant.components.marketplace.async_setup_entry",
+    "homeassistant.components.marketplace.async_unload_entry",
+    "homeassistant.components.marketplace.base.MarketplaceConfiguration.from_entry",
+    "homeassistant.components.marketplace.base.MarketplaceManager.async_can_update",
+    "homeassistant.components.marketplace.base.MarketplaceManager.async_check_rate_limit",
+    "homeassistant.components.marketplace.base.MarketplaceManager.async_dispatch",
+    "homeassistant.components.marketplace.base.MarketplaceManager.async_download_file",
+    "homeassistant.components.marketplace.llm.GetInfoTool.async_call",
+    "homeassistant.components.marketplace.llm.async_get_tools",
+    "homeassistant.components.marketplace.repairs.CriticalRepositoryFixFlow.async_step_confirm",
+    "homeassistant.components.marketplace.repairs.CriticalRepositoryFixFlow.async_step_init",
+    "homeassistant.components.marketplace.repairs.async_create_fix_flow",
+    "homeassistant.components.marketplace.repositories.base.Repository._async_install_via_github_api",
+    "homeassistant.components.marketplace.repositories.base.Repository._async_resolve_catalog_content",
+    "homeassistant.components.marketplace.repositories.base.Repository._async_update_releases",
+    "homeassistant.components.marketplace.repositories.base.Repository._async_write_version",
+    "homeassistant.components.marketplace.repositories.base.Repository._content_name",
+    "homeassistant.components.marketplace.repositories.integration.IntegrationRepository._async_download_integration_manifest",
+    "homeassistant.components.marketplace.repositories.integration.IntegrationRepository._async_resolve_catalog_content",
+    "homeassistant.components.marketplace.repositories.integration.IntegrationRepository._content_name",
+    "homeassistant.components.marketplace.repositories.integration.IntegrationRepository._use_integration_manifest",
+    "homeassistant.components.marketplace.repositories.integration.IntegrationRepository.async_check_written_content",
+    "homeassistant.components.marketplace.repositories.plugin.PluginRepository._async_resolve_catalog_content",
+    "homeassistant.components.marketplace.repositories.plugin.PluginRepository._find_target_asset",
+    "homeassistant.components.marketplace.repositories.plugin.PluginRepository._get_resource_handler",
+    "homeassistant.components.marketplace.repositories.plugin.PluginRepository.async_check_written_content",
+    "homeassistant.components.marketplace.repositories.plugin.PluginRepository.async_post_installation",
+    "homeassistant.components.marketplace.utils.data.MarketplaceData.async_restore_repository",
+    "homeassistant.components.marketplace.utils.data.MarketplaceData.async_store_repository_data",
+    "homeassistant.components.marketplace.utils.data.MarketplaceData.async_write",
+    "homeassistant.components.marketplace.utils.data.MarketplaceData.restore",
+    "homeassistant.components.matter.climate.MatterClimate.async_added_to_hass",
+    "homeassistant.components.matter.climate.MatterClimate.async_set_hvac_mode",
+    "homeassistant.components.matter.climate.MatterClimate.async_set_temperature",
+    "homeassistant.components.matter.climate.MatterClimate.async_turn_on",
+    "homeassistant.components.matter.discovery._matches_cluster_revision",
+    "homeassistant.components.matter.discovery.async_discover_entities",
+    "homeassistant.components.matter.event.MatterEventEntityBase.async_added_to_hass",
+    "homeassistant.components.matter.event.async_setup_entry",
+    "homeassistant.components.matter.models.MatterEntityInfo.primary_attribute",
+    "homeassistant.components.matter.semantic_tags.ChildDeviceName.comparison_key",
+    "homeassistant.components.matter.semantic_tags.resolve_group_names",
+    "homeassistant.components.matter.services.async_setup_services",
+    "homeassistant.components.matter.switch.MatterSwitch.async_turn_off",
+    "homeassistant.components.matter.switch.MatterSwitch.async_turn_on",
+    "homeassistant.components.mqtt_eventstream.async_setup",
+    "homeassistant.components.myuplink.coordinator.MyUplinkDataCoordinator._async_update_data",
+    "homeassistant.components.myuplink.select.MyUplinkSelect.current_option",
+    "homeassistant.components.myuplink.select.MyUplinkSmartHomeModeSelect.available",
+    "homeassistant.components.myuplink.select.async_setup_entry",
+    "homeassistant.components.netatmo.coordinator.NetatmoDataHandler.async_setup",
+    "homeassistant.components.netatmo.coordinator.NetatmoDataHandler.async_update",
+    "homeassistant.components.netatmo.coordinator.NetatmoDataHandler.subscribe",
+    "homeassistant.components.netatmo.coordinator.NetatmoDataHandler.unsubscribe",
+    "homeassistant.components.nmap_tracker.NmapDeviceScanner.async_setup",
+    "homeassistant.components.nmap_tracker.async_setup_entry",
+    "homeassistant.components.nmap_tracker.async_unload_entry",
+    "homeassistant.components.nmap_tracker.config_flow.NmapTrackerConfigFlow.async_get_options_flow",
+    "homeassistant.components.nmap_tracker.config_flow.NmapTrackerConfigFlow.async_step_user",
+    "homeassistant.components.nmap_tracker.config_flow.OptionsFlowHandler.async_step_init",
+    "homeassistant.components.onvif.config_flow.OnvifFlowHandler.async_step_dhcp",
+    "homeassistant.components.onvif.config_flow.OnvifFlowHandler.async_step_reauth",
+    "homeassistant.components.onvif.config_flow.OnvifFlowHandler.async_step_reconfigure",
+    "homeassistant.components.onvif.config_flow.OnvifFlowHandler.async_step_user",
+    "homeassistant.components.openai_conversation.async_setup",
+    "homeassistant.components.openai_conversation.async_setup_entry",
+    "homeassistant.components.openai_conversation.async_unload_entry",
+    "homeassistant.components.openai_conversation.config_flow.OpenAIConfigFlow.async_step_reconfigure",
+    "homeassistant.components.openai_conversation.config_flow.OpenAIConfigFlow.async_step_user",
+    "homeassistant.components.openai_conversation.config_flow.OpenAISubentryFlowHandler.async_step_init",
+    "homeassistant.components.openai_conversation.entity._convert_content_to_param",
+    "homeassistant.components.openai_conversation.entity._format_structured_output",
+    "homeassistant.components.openai_conversation.entity._format_tool",
+    "homeassistant.components.openai_conversation.tts.OpenAITTSEntity.async_get_tts_audio",
+    "homeassistant.components.openai_conversation.tts.OpenAITTSEntity.async_get_tts_audio.message_gen",
+    "homeassistant.components.openai_conversation.tts.OpenAITTSEntity.async_stream_tts_audio",
+    "homeassistant.components.proxmoxve.coordinator.ProxmoxStatusCoordinator._async_setup",
+    "homeassistant.components.proxmoxve.coordinator.ProxmoxStatusCoordinator._async_update_data",
+    "homeassistant.components.proxmoxve.entity.ProxmoxNodeEntity.available",
+    "homeassistant.components.proxmoxve.sensor.ProxmoxNodeSensor.available",
+    "homeassistant.components.proxmoxve.sensor.ProxmoxNodeSensor.native_value",
+    "homeassistant.components.rainbird.calendar.RainBirdCalendarEntity.async_get_events",
+    "homeassistant.components.rainbird.calendar.RainBirdCalendarEntity.event",
+    "homeassistant.components.recorder.core.Recorder._adjust_lru_size",
+    "homeassistant.components.recorder.core.Recorder._async_check_queue",
+    "homeassistant.components.recorder.core.Recorder._async_setup_periodic_tasks",
+    "homeassistant.components.recorder.core.Recorder._available_memory",
+    "homeassistant.components.recorder.core.Recorder._close_connection",
+    "homeassistant.components.skoda.binary_sensor.SkodaBinarySensor.is_on",
+    "homeassistant.components.skoda.binary_sensor.async_setup_entry",
+    "homeassistant.components.sun.async_setup",
+    "homeassistant.components.sun.async_setup_entry",
+    "homeassistant.components.sun.async_unload_entry",
+    "homeassistant.components.sun.condition.SunCondition._async_check",
+    "homeassistant.components.sun.condition.SunCondition.async_validate_complete_config",
+    "homeassistant.components.sun.condition.SunCondition.async_validate_config",
+    "homeassistant.components.sun.condition.async_get_conditions",
+    "homeassistant.components.sun.entity.Sun.async_added_to_hass",
+    "homeassistant.components.sun.entity.Sun.extra_state_attributes",
+    "homeassistant.components.sun.entity.Sun.state",
+    "homeassistant.components.sun.trigger.LegacySunTrigger.async_validate_complete_config",
+    "homeassistant.components.sun.trigger.SunEventTrigger.async_attach_runner",
+    "homeassistant.components.sun.trigger.SunEventTrigger.async_attach_runner.async_remove",
+    "homeassistant.components.sun.trigger.SunEventTrigger.async_attach_runner.handle_event",
+    "homeassistant.components.sun.trigger.SunEventTrigger.async_validate_config",
+    "homeassistant.components.system_bridge.binary_sensor.SystemBridgeBinarySensor.is_on",
+    "homeassistant.components.system_bridge.binary_sensor.async_setup_entry",
+    "homeassistant.components.system_bridge.coordinator.SystemBridgeDataUpdateCoordinator._async_update_data",
+    "homeassistant.components.system_bridge.coordinator.SystemBridgeDataUpdateCoordinator.async_shutdown",
+    "homeassistant.components.system_bridge.sensor.SystemBridgeSensor.native_value",
+    "homeassistant.components.system_bridge.sensor.battery_state",
+    "homeassistant.components.tankerkoenig.binary_sensor.StationOpenBinarySensorEntity.is_on",
+    "homeassistant.components.tankerkoenig.binary_sensor.async_setup_entry",
+    "homeassistant.components.telegram_bot.async_setup",
+    "homeassistant.components.telegram_bot.async_setup_entry",
+    "homeassistant.components.telegram_bot.async_unload_entry",
+    "homeassistant.components.telegram_bot.bot.BaseTelegramBot.shutdown",
+    "homeassistant.components.telegram_bot.bot.GuardedBot.get_updates",
+    "homeassistant.components.telegram_bot.bot.TelegramNotificationService.answer_callback_query",
+    "homeassistant.components.telegram_bot.bot.TelegramNotificationService.delete_message",
+    "homeassistant.components.telegram_bot.bot.TelegramNotificationService.download_file",
+    "homeassistant.components.telegram_bot.broadcast.async_setup_bot_platform",
+    "homeassistant.components.telegram_bot.config_flow.OptionsFlowHandler.async_step_init",
+    "homeassistant.components.telegram_bot.config_flow.TelegramBotConfigFlow.async_step_reconfigure",
+    "homeassistant.components.telegram_bot.config_flow.TelegramBotConfigFlow.async_step_user",
+    "homeassistant.components.telegram_bot.polling.PollBot.shutdown",
+    "homeassistant.components.telegram_bot.polling.PollBot.start_polling",
+    "homeassistant.components.telegram_bot.polling.async_setup_bot_platform",
+    "homeassistant.components.telegram_bot.polling.error_callback",
+    "homeassistant.components.telegram_bot.polling.process_error",
+    "homeassistant.components.telegram_bot.webhooks.PushBot.register_webhook",
+    "homeassistant.components.telegram_bot.webhooks.PushBot.shutdown",
+    "homeassistant.components.telegram_bot.webhooks.PushBot.start_application",
+    "homeassistant.components.telegram_bot.webhooks.PushBotView.post",
+    "homeassistant.components.template.coordinator.TriggerUpdateCoordinator._execute_update",
+    "homeassistant.components.template.coordinator.TriggerUpdateCoordinator.async_shutdown",
+    "homeassistant.components.template.coordinator.TriggerUpdateCoordinator.referenced_blueprint",
+    "homeassistant.components.template.coordinator.TriggerUpdateCoordinator.trigger_variables",
+    "homeassistant.components.template.coordinator.TriggerUpdateCoordinator.unique_id",
+    "homeassistant.components.teslemetry.binary_sensor.TeslemetryEnergyLocalBinarySensorEntity.is_on",
+    "homeassistant.components.teslemetry.binary_sensor.async_setup_entry",
+    "homeassistant.components.teslemetry.sensor.TeslemetryEnergyLiveSensorEntity.available",
+    "homeassistant.components.teslemetry.sensor.TeslemetryStreamSensorEntity.async_added_to_hass",
+    "homeassistant.components.teslemetry.sensor.async_setup_entry",
+    "homeassistant.components.tessie.cover.TessieSunroofEntity.current_cover_position",
+    "homeassistant.components.tessie.cover.TessieWindowEntity.async_close_cover",
+    "homeassistant.components.tessie.cover.TessieWindowEntity.async_open_cover",
+    "homeassistant.components.tessie.cover.TessieWindowEntity.is_closed",
+    "homeassistant.components.tessie.entity.TessieBaseEntity._handle_coordinator_update",
+    "homeassistant.components.tessie.helpers.charge_state_to_option",
+    "homeassistant.components.tessie.helpers.handle_command",
+    "homeassistant.components.tessie.helpers.handle_vehicle_command",
+    "homeassistant.components.tessie.lock.TessieLockEntity.async_lock",
+    "homeassistant.components.tessie.lock.async_setup_entry",
+    "homeassistant.components.triggercmd.async_setup_entry",
+    "homeassistant.components.triggercmd.async_unload_entry",
+    "homeassistant.components.tuya.sensor.TuyaSensorEntity.native_value",
+    "homeassistant.components.usb.USBDiscovery.async_stop",
+    "homeassistant.components.usb.async_setup",
+    "homeassistant.components.utility_meter.sensor.UtilityMeterSensor.async_added_to_hass",
+    "homeassistant.components.utility_meter.sensor.UtilityMeterSensor.async_will_remove_from_hass",
+    "homeassistant.components.utility_meter.sensor.UtilityMeterSensor.device_class",
+    "homeassistant.components.utility_meter.sensor.UtilityMeterSensor.extra_state_attributes",
+    "homeassistant.components.utility_meter.sensor.UtilityMeterSensor.start",
+    "homeassistant.components.vesync.async_setup",
+    "homeassistant.components.vesync.async_setup_entry",
+    "homeassistant.components.vesync.async_unload_entry",
+    "homeassistant.components.vesync.coordinator.VeSyncDataCoordinator._async_update_data",
+    "homeassistant.components.vesync.sensor.VeSyncSensorEntity.native_unit_of_measurement",
+    "homeassistant.components.vesync.sensor.VeSyncSensorEntity.native_value",
+    "homeassistant.components.vicare.switch.ViCareQuickmodeSwitch.turn_off",
+    "homeassistant.components.vicare.switch.ViCareQuickmodeSwitch.turn_on",
+    "homeassistant.components.vicare.switch.ViCareQuickmodeSwitch.update",
+    "homeassistant.components.vicare.switch.ViCareSwitch.async_turn_off",
+    "homeassistant.components.vicare.switch.ViCareSwitch.async_turn_on",
+    "homeassistant.components.vlc_telnet.media_player.VlcDevice.async_browse_media",
+    "homeassistant.components.vlc_telnet.media_player.VlcDevice.async_clear_playlist",
+    "homeassistant.components.vlc_telnet.media_player.VlcDevice.async_media_next_track",
+    "homeassistant.components.vlc_telnet.media_player.VlcDevice.async_media_pause",
+    "homeassistant.components.vlc_telnet.media_player.VlcDevice.async_media_play",
+    "homeassistant.components.watergate.async_setup_entry",
+    "homeassistant.components.watergate.async_unload_entry",
+    "homeassistant.components.watergate.binary_sensor.SonicBinarySensor.available",
+    "homeassistant.components.watergate.binary_sensor.async_setup_entry",
+    "homeassistant.components.watergate.coordinator.WatergateDataCoordinator._async_update_data",
+    "homeassistant.components.watergate.coordinator.WatergateDataCoordinator.async_set_updated_data",
+    "homeassistant.components.watergate.diagnostics.async_get_config_entry_diagnostics",
+    "homeassistant.components.watergate.number.SonicAutoShutOffThreshold.native_value",
+    "homeassistant.components.watergate.number.async_setup_entry",
+    "homeassistant.components.watergate.sensor.SonicSensor.available",
+    "homeassistant.components.watergate.sensor.SonicSensor.native_value",
+    "homeassistant.components.watergate.switch.SonicAutoShutOffSwitch.async_turn_off",
+    "homeassistant.components.watergate.switch.SonicAutoShutOffSwitch.async_turn_on",
+    "homeassistant.components.watergate.switch.SonicAutoShutOffSwitch.available",
+    "homeassistant.components.watergate.switch.SonicAutoShutOffSwitch.is_on",
+    "homeassistant.components.watergate.valve.SonicValve.is_closed",
+    "homeassistant.components.watergate.valve.async_setup_entry",
+    "homeassistant.components.zha.async_setup",
+    "homeassistant.components.zha.async_setup_entry",
+    "homeassistant.components.zha.async_unload_entry",
+    "homeassistant.components.zha.config_flow.BaseZhaFlow.hass",
+    "homeassistant.components.zha.config_flow.ZhaConfigFlowHandler.async_get_options_flow",
+    "homeassistant.components.zha.config_flow.ZhaConfigFlowHandler.async_step_user",
+    "homeassistant.components.zha.config_flow.ZhaConfigFlowHandler.async_step_zeroconf",
+    "homeassistant.components.zha.config_flow.ZhaOptionsFlowHandler.async_step_init",
+    "homeassistant.components.zha.helpers.ZHAGatewayProxy.shutdown",
+    "homeassistant.components.zha.helpers.ZHAGroupProxy.device_id",
+    "homeassistant.components.zha.helpers.ZHAGroupProxy.device_info",
+    "homeassistant.components.zha.helpers.async_add_entities",
+    "homeassistant.components.zha.websocket_api._cv_cluster_binding",
+    "homeassistant.components.zha.websocket_api._cv_group_member",
+    "homeassistant.components.zha.websocket_api._cv_zigpy_network_backup",
+    "homeassistant.components.zha.websocket_api.websocket_permit_devices",
+    "homeassistant.components.zha.websocket_api.websocket_permit_devices.forward_messages",
+    "homeassistant.components.zwave_js.DriverEvents.setup",
+    "homeassistant.components.zwave_js.async_setup",
+    "homeassistant.components.zwave_js.async_setup_entry",
+    "homeassistant.components.zwave_js.async_unload_entry",
+    "homeassistant.components.zwave_js.binary_sensor.ZWaveBooleanBinarySensor.is_on",
+    "homeassistant.components.zwave_js.binary_sensor.async_setup_entry",
+    "homeassistant.components.zwave_js.button.ZwaveBooleanNodeButton.async_press",
+    "homeassistant.components.zwave_js.button.async_setup_entry",
+    "homeassistant.components.zwave_js.climate.ZWaveClimate.async_added_to_hass",
+    "homeassistant.components.zwave_js.climate.ZWaveClimate.async_set_hvac_mode",
+    "homeassistant.components.zwave_js.climate.ZWaveClimate.async_set_temperature",
+    "homeassistant.components.zwave_js.climate.ZWaveClimate.async_turn_off",
+    "homeassistant.components.zwave_js.climate.ZWaveClimate.async_turn_on",
+    "homeassistant.components.zwave_js.cover.CoverPositionMixin.async_close_cover",
+    "homeassistant.components.zwave_js.cover.CoverPositionMixin.async_open_cover",
+    "homeassistant.components.zwave_js.cover.CoverPositionMixin.async_set_cover_position",
+    "homeassistant.components.zwave_js.cover.CoverPositionMixin.async_stop_cover",
+    "homeassistant.components.zwave_js.cover.CoverPositionMixin.current_cover_position",
+    "homeassistant.components.zwave_js.discovery.check_value",
+    "homeassistant.components.zwave_js.discovery_data_template.DynamicCurrentTempClimateDataTemplate.resolve_data",
+    "homeassistant.components.zwave_js.entity.ZWaveBaseEntity.async_added_to_hass",
+    "homeassistant.components.zwave_js.entity.ZWaveBaseEntity.available",
+    "homeassistant.components.zwave_js.entity.ZWaveBaseEntity.device_info",
+    "homeassistant.components.zwave_js.event.ZwaveEventEntity.async_added_to_hass",
+    "homeassistant.components.zwave_js.event.async_setup_entry",
+    "homeassistant.components.zwave_js.fan.ValueMappingZwaveFan.async_set_preset_mode",
+    "homeassistant.components.zwave_js.fan.ValueMappingZwaveFan.available",
+    "homeassistant.components.zwave_js.fan.ValueMappingZwaveFan.preset_mode",
+    "homeassistant.components.zwave_js.fan.ValueMappingZwaveFan.preset_modes",
+    "homeassistant.components.zwave_js.fan.ValueMappingZwaveFan.speed_count",
+    "homeassistant.components.zwave_js.humidifier.ZWaveHumidifier.async_set_humidity",
+    "homeassistant.components.zwave_js.humidifier.ZWaveHumidifier.async_turn_off",
+    "homeassistant.components.zwave_js.humidifier.ZWaveHumidifier.async_turn_on",
+    "homeassistant.components.zwave_js.humidifier.ZWaveHumidifier.max_humidity",
+    "homeassistant.components.zwave_js.humidifier.ZWaveHumidifier.min_humidity",
+    "homeassistant.components.zwave_js.light.ZwaveLight.async_turn_off",
+    "homeassistant.components.zwave_js.light.ZwaveLight.async_turn_on",
+    "homeassistant.components.zwave_js.light.ZwaveLight.brightness",
+    "homeassistant.components.zwave_js.light.ZwaveLight.is_on",
+    "homeassistant.components.zwave_js.lock.ZWaveLock.async_lock",
+    "homeassistant.components.zwave_js.lock.async_setup_entry",
+    "homeassistant.components.zwave_js.models.BaseDiscoverySchemaDataTemplate.resolve_data",
+    "homeassistant.components.zwave_js.number.ZWaveWakeUpIntervalNumberEntity.native_step",
+    "homeassistant.components.zwave_js.number.ZwaveNumberEntity.native_max_value",
+    "homeassistant.components.zwave_js.number.ZwaveNumberEntity.native_min_value",
+    "homeassistant.components.zwave_js.number.ZwaveNumberEntity.native_unit_of_measurement",
+    "homeassistant.components.zwave_js.number.ZwaveNumberEntity.native_value",
+    "homeassistant.components.zwave_js.select.ZWaveDoorLockSelectEntity.options",
+    "homeassistant.components.zwave_js.select.ZwaveSelectEntity.async_select_option",
+    "homeassistant.components.zwave_js.select.ZwaveSelectEntity.current_option",
+    "homeassistant.components.zwave_js.sensor.ZWaveMeterSensor.extra_state_attributes",
+    "homeassistant.components.zwave_js.sensor.ZWaveNodeStatusSensor.async_added_to_hass",
+    "homeassistant.components.zwave_js.sensor.ZWaveNumericSensor.async_prepare_to_add_to_hass",
+    "homeassistant.components.zwave_js.sensor.async_setup_entry",
+    "homeassistant.components.zwave_js.siren.ZwaveSirenEntity.async_turn_off",
+    "homeassistant.components.zwave_js.siren.ZwaveSirenEntity.async_turn_on",
+    "homeassistant.components.zwave_js.switch.ZWaveSwitch.async_turn_off",
+    "homeassistant.components.zwave_js.switch.ZWaveSwitch.async_turn_on",
+    "homeassistant.components.zwave_js.switch.ZWaveSwitch.is_on",
+    "homeassistant.config_entries.ConfigEntries._async_remove_unserializable_entries",
+    "homeassistant.config_entries.ConfigEntries._async_scan_orphan_ignored_entries",
+    "homeassistant.config_entries.ConfigEntries._async_schedule_save",
+    "homeassistant.config_entries.ConfigEntries._async_shutdown",
+    "homeassistant.config_entries.ConfigEntries.async_add",
+    "homeassistant.core.Context.as_dict",
+    "homeassistant.core.Context.json_fragment",
+    "homeassistant.core.Event.time_fired",
+    "homeassistant.core.EventBus.async_fire",
+    "homeassistant.core.EventBus.async_listen",
+    "homeassistant.helpers.llm.API.async_get_api_instance",
+    "homeassistant.helpers.llm.APIInstance.async_call_tool",
+    "homeassistant.helpers.llm.MergedAPI._custom_serializer.merged",
+    "homeassistant.helpers.llm.Tool.async_call",
+    "homeassistant.helpers.llm.async_get_api",
+    "homeassistant.helpers.template.context.TemplateContextManager.set_template",
+    "homeassistant.helpers.template.context.render_with_context",
+    "tests.components.asuswrt.conftest.mock_available_temps_fixture",
+    "tests.components.asuswrt.conftest.mock_controller_connect_legacy",
+    "tests.components.asuswrt.conftest.mock_controller_patch_setup_entry",
+    "tests.components.asuswrt.conftest.mock_devices_http_fixture",
+    "tests.components.asuswrt.conftest.mock_devices_legacy_fixture",
+    "tests.components.dynalite.common.create_entity_from_device",
+    "tests.components.dynalite.common.create_mock_device",
+    "tests.components.dynalite.common.get_entry_id_from_hass",
+    "tests.components.dynalite.common.run_service_tests",
+    "tests.components.honeywell.conftest.another_config_data",
+    "tests.components.honeywell.conftest.config_data",
+    "tests.components.honeywell.conftest.config_entry",
+    "tests.components.honeywell.conftest.config_entry2",
+    "tests.components.honeywell.conftest.config_options",
+    "tests.components.logbook.common.MockRow.__getitem__",
+    "tests.components.logbook.common.MockRow.__init__",
+    "tests.components.logbook.common.MockRow.time_fired_isoformat",
+    "tests.components.logbook.common.MockRow.time_fired_minute",
+    "tests.components.logbook.common.mock_recorder_loaded",
+    "tests.components.lyngdorf.conftest._steppable",
+    "tests.components.lyngdorf.conftest._volume_control",
+    "tests.components.lyngdorf.conftest.mock_config_entry",
+    "tests.components.lyngdorf.conftest.mock_setup_entry",
+    "tests.components.lyngdorf.conftest.ssdp_scanner_mock",
+    "tests.components.matter.common._setup_integration_with_nodes",
+    "tests.components.matter.common._setup_integration_with_nodes._get_node",
+    "tests.components.matter.common.load_and_parse_node_fixture",
+    "tests.components.matter.common.load_node_fixture",
+    "tests.components.matter.common.setup_integration_with_node_fixture",
+    "tests.components.myuplink.conftest.device_fixture",
+    "tests.components.myuplink.conftest.load_device_file",
+    "tests.components.myuplink.conftest.mock_config_entry",
+    "tests.components.myuplink.conftest.mock_expires_at",
+    "tests.components.myuplink.conftest.setup_credentials",
+    "tests.components.onvif._setup_mock_events",
+    "tests.components.onvif.setup_mock_device",
+    "tests.components.onvif.setup_mock_device.mock_constructor",
+    "tests.components.onvif.setup_mock_onvif_camera",
+    "tests.components.onvif.setup_mock_onvif_camera.mock_constructor",
+    "tests.components.openai_conversation.conftest.mock_config_entry",
+    "tests.components.openai_conversation.conftest.mock_config_entry_with_assist",
+    "tests.components.openai_conversation.conftest.mock_conversation_subentry_data",
+    "tests.components.openai_conversation.conftest.mock_stt_subentry_data",
+    "tests.components.openai_conversation.conftest.mock_tts_subentry_data",
+    "tests.components.proxmoxve.conftest._mock_endpoint",
+    "tests.components.proxmoxve.conftest._mock_guest",
+    "tests.components.proxmoxve.conftest._mock_vm",
+    "tests.components.proxmoxve.conftest.mock_proxmox_client",
+    "tests.components.proxmoxve.conftest.mock_setup_entry",
+    "tests.components.telegram_bot.conftest.BotMock.mock_external_calls.__init__",
+    "tests.components.telegram_bot.conftest.mock_external_calls",
+    "tests.components.telegram_bot.conftest.mock_external_calls.mock_send_media_group",
+    "tests.components.telegram_bot.conftest.mock_polling_config_entry",
+    "tests.components.telegram_bot.conftest.mock_register_webhook"
+  ],
+  "deploy_targets": [],
+  "head_sha": "af9526a7109ad56fc48dfb2ee679f8aba298e133",
+  "impacted_test_count": 100,
+  "impacted_tests": [
+    "benchmarks/test_core_services.py",
+    "tests/components/airvisual_pro/test_sensor.py",
+    "tests/components/assist_pipeline/test_pipeline.py",
+    "tests/components/asuswrt/test_sensor.py",
+    "tests/components/calendar/test_init.py",
+    "tests/components/climate/test_init.py",
+    "tests/components/cloud/test_llm.py",
+    "tests/components/config/test_llm.py",
+    "tests/components/control4/test_climate.py",
+    "tests/components/conversation/test_chat_log.py",
+    "tests/components/daikin/test_config_flow.py",
+    "tests/components/dormakaba_dkey/test_init.py",
+    "tests/components/dynalite/test_bridge.py",
+    "tests/components/dynalite/test_config_flow.py",
+    "tests/components/dynalite/test_init.py",
+    "tests/components/dynalite/test_panel.py",
+    "tests/components/emby/test_config_flow.py",
+    "tests/components/emby/test_init.py",
+    "tests/components/esphome/test_assist_satellite.py",
+    "tests/components/esphome/test_ffmpeg_proxy.py",
+    "tests/components/esphome/test_media_player.py",
+    "tests/components/evohome/test_button.py",
+    "tests/components/google/test_calendar.py",
+    "tests/components/growatt_server/test_init.py",
+    "tests/components/homekit/test_accessories.py",
+    "tests/components/homekit/test_init.py",
+    "tests/components/homekit/test_type_switches.py",
+    "tests/components/homematicip_cloud/test_binary_sensor.py",
+    "tests/components/homematicip_cloud/test_device.py",
+    "tests/components/honeywell/test_climate.py",
+    "tests/components/http/test_llm.py",
+    "tests/components/huawei_lte/test_config_flow.py",
+    "tests/components/huawei_lte/test_init.py",
+    "tests/components/lametric/test_notify.py",
+    "tests/components/lektrico/test_sensor.py",
+    "tests/components/lg_thinq/test_init.py",
+    "tests/components/libresync/test_diagnostics.py",
+    "tests/components/libresync/test_init.py",
+    "tests/components/logbook/test_init.py",
+    "tests/components/logbook/test_websocket_api.py",
+    "tests/components/lyngdorf/test_media_player.py",
+    "tests/components/lyngdorf/test_select.py",
+    "tests/components/lyngdorf/test_sensor.py",
+    "tests/components/marketplace/test_init.py",
+    "tests/components/marketplace/test_llm.py",
+    "tests/components/marketplace/test_reload.py",
+    "tests/components/marketplace/test_repairs.py",
+    "tests/components/marketplace/test_repositories.py",
+    "tests/components/matter/test_climate.py",
+    "tests/components/matter/test_event.py",
+    "tests/components/matter/test_switch.py",
+    "tests/components/midea/test_init.py",
+    "tests/components/mysensors/test_config_flow.py",
+    "tests/components/myuplink/test_init.py",
+    "tests/components/myuplink/test_select.py",
+    "tests/components/netatmo/test_camera.py",
+    "tests/components/nmap_tracker/test_config_flow.py",
+    "tests/components/nmap_tracker/test_device_tracker.py",
+    "tests/components/nmap_tracker/test_init.py",
+    "tests/components/onvif/test_config_flow.py",
+    "tests/components/openai_conversation/test_config_flow.py",
+    "tests/components/openai_conversation/test_init.py",
+    "tests/components/openai_conversation/test_tts.py",
+    "tests/components/proxmoxve/test_sensor.py",
+    "tests/components/rainbird/test_calendar.py",
+    "tests/components/recorder/test_init.py",
+    "tests/components/skoda/test_binary_sensor.py",
+    "tests/components/sun/test_condition.py",
+    "tests/components/sun/test_init.py",
+    "tests/components/system_bridge/test_sensor.py",
+    "tests/components/tankerkoenig/test_binary_sensor.py",
+    "tests/components/telegram_bot/test_config_flow.py",
+    "tests/components/telegram_bot/test_telegram_bot.py",
+    "tests/components/telegram_bot/test_webhooks.py",
+    "tests/components/template/test_trigger_entity.py",
+    "tests/components/teslemetry/test_binary_sensor.py",
+    "tests/components/tessie/test_cover.py",
+    "tests/components/tessie/test_lock.py",
+    "tests/components/triggercmd/test_init.py",
+    "tests/components/tuya/test_sensor.py",
+    "tests/components/usb/test_init.py",
+    "tests/components/utility_meter/test_sensor.py",
+    "tests/components/vesync/test_coordinator.py",
+    "tests/components/vesync/test_init.py",
+    "tests/components/vesync/test_sensor.py",
+    "tests/components/vicare/test_switch.py",
+    "tests/components/vlc_telnet/test_media_player.py",
+    "tests/components/watergate/test_diagnostics.py",
+    "tests/components/watergate/test_init.py",
+    "tests/components/zha/test_config_flow.py",
+    "tests/components/zha/test_helpers.py",
+    "tests/components/zha/test_init.py",
+    "tests/components/zha/test_websocket_api.py",
+    "tests/components/zwave_js/test_binary_sensor.py",
+    "tests/components/zwave_js/test_climate.py",
+    "tests/components/zwave_js/test_discovery.py",
+    "tests/components/zwave_js/test_init.py",
+    "tests/components/zwave_js/test_sensor.py",
+    "tests/helpers/template/test_context.py",
+    "tests/test_config_entries.py"
+  ],
+  "lists_truncated": false,
+  "reason": "Some changed source files have no confirmed impacted test.",
+  "requires_full_suite": true,
+  "schema_version": 1,
+  "test_selection": [
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "benchmarks/test_core_services.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "benchmarks/test_core_services.py"
+    },
+    {
+      "changed_file_count": 16,
+      "changed_files": [
+        "homeassistant/components/calendar/__init__.py",
+        "homeassistant/components/dormakaba_dkey/__init__.py",
+        "homeassistant/components/emby/__init__.py",
+        "homeassistant/components/growatt_server/__init__.py",
+        "homeassistant/components/huawei_lte/__init__.py",
+        "homeassistant/components/libresync/__init__.py",
+        "homeassistant/components/marketplace/__init__.py",
+        "homeassistant/components/nmap_tracker/__init__.py",
+        "homeassistant/components/openai_conversation/__init__.py",
+        "homeassistant/components/sun/__init__.py",
+        "homeassistant/components/telegram_bot/__init__.py",
+        "homeassistant/components/triggercmd/__init__.py",
+        "homeassistant/components/vesync/__init__.py",
+        "homeassistant/components/watergate/__init__.py",
+        "homeassistant/components/zha/__init__.py",
+        "homeassistant/components/zwave_js/__init__.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/midea/test_init.py"
+    },
+    {
+      "changed_file_count": 6,
+      "changed_files": [
+        "homeassistant/components/cloud/llm.py",
+        "homeassistant/components/config/llm.py",
+        "homeassistant/components/conversation/chat_log.py",
+        "homeassistant/components/http/llm.py",
+        "homeassistant/components/marketplace/llm.py",
+        "homeassistant/components/openai_conversation/tts.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/assist_pipeline/test_pipeline.py"
+    },
+    {
+      "changed_file_count": 4,
+      "changed_files": [
+        "homeassistant/components/control4/climate.py",
+        "homeassistant/components/honeywell/climate.py",
+        "homeassistant/components/matter/climate.py",
+        "homeassistant/components/zwave_js/climate.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/components/climate/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/airvisual_pro/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/airvisual_pro/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/asuswrt/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/asuswrt/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/calendar/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/calendar/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/cloud/test_llm.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/cloud/test_llm.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/config/test_llm.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/config/test_llm.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/control4/test_climate.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/control4/test_climate.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/conversation/test_chat_log.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/conversation/test_chat_log.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/daikin/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/daikin/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/dormakaba_dkey/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/dormakaba_dkey/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/dynalite/test_bridge.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/dynalite/test_bridge.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/dynalite/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/dynalite/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/dynalite/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/dynalite/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/dynalite/test_panel.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/dynalite/test_panel.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/emby/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/emby/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/emby/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/emby/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/esphome/test_assist_satellite.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/esphome/test_assist_satellite.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/esphome/test_ffmpeg_proxy.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/esphome/test_ffmpeg_proxy.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/esphome/test_media_player.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/esphome/test_media_player.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/evohome/test_button.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/evohome/test_button.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/google/test_calendar.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/google/test_calendar.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/growatt_server/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/growatt_server/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/homekit/test_accessories.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/homekit/test_accessories.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/homekit/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/homekit/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/homekit/test_type_switches.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/homekit/test_type_switches.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/homematicip_cloud/test_binary_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/homematicip_cloud/test_binary_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/homematicip_cloud/test_device.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/homematicip_cloud/test_device.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/honeywell/test_climate.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/honeywell/test_climate.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/http/test_llm.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/http/test_llm.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/huawei_lte/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/huawei_lte/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/huawei_lte/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/huawei_lte/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/lametric/test_notify.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/lametric/test_notify.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/lektrico/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/lektrico/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/lg_thinq/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/lg_thinq/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/libresync/test_diagnostics.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/libresync/test_diagnostics.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/libresync/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/libresync/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/logbook/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/logbook/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/logbook/test_websocket_api.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/logbook/test_websocket_api.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/lyngdorf/test_media_player.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/lyngdorf/test_media_player.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/lyngdorf/test_select.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/lyngdorf/test_select.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/lyngdorf/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/lyngdorf/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/marketplace/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/marketplace/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/marketplace/test_llm.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/marketplace/test_llm.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/marketplace/test_reload.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/marketplace/test_reload.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/marketplace/test_repairs.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/marketplace/test_repairs.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/marketplace/test_repositories.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/marketplace/test_repositories.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/matter/test_climate.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/matter/test_climate.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/matter/test_event.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/matter/test_event.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/matter/test_switch.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/matter/test_switch.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/mysensors/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/mysensors/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/myuplink/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/myuplink/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/myuplink/test_select.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/myuplink/test_select.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/netatmo/test_camera.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/netatmo/test_camera.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/nmap_tracker/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/nmap_tracker/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/nmap_tracker/test_device_tracker.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/nmap_tracker/test_device_tracker.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/nmap_tracker/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/nmap_tracker/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/onvif/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/onvif/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/openai_conversation/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/openai_conversation/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/openai_conversation/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/openai_conversation/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/openai_conversation/test_tts.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/openai_conversation/test_tts.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/proxmoxve/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/proxmoxve/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/rainbird/test_calendar.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/rainbird/test_calendar.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/recorder/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/recorder/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/skoda/test_binary_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/skoda/test_binary_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/sun/test_condition.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/sun/test_condition.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/sun/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/sun/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/system_bridge/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/system_bridge/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/tankerkoenig/test_binary_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/tankerkoenig/test_binary_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/telegram_bot/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/telegram_bot/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/telegram_bot/test_telegram_bot.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/telegram_bot/test_telegram_bot.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/telegram_bot/test_webhooks.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/telegram_bot/test_webhooks.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/template/test_trigger_entity.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/template/test_trigger_entity.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/teslemetry/test_binary_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/teslemetry/test_binary_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/tessie/test_cover.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/tessie/test_cover.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/tessie/test_lock.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/tessie/test_lock.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/triggercmd/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/triggercmd/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/tuya/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/tuya/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/usb/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/usb/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/utility_meter/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/utility_meter/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/vesync/test_coordinator.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/vesync/test_coordinator.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/vesync/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/vesync/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/vesync/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/vesync/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/vicare/test_switch.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/vicare/test_switch.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/vlc_telnet/test_media_player.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/vlc_telnet/test_media_player.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/watergate/test_diagnostics.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/watergate/test_diagnostics.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/watergate/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/watergate/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/zha/test_config_flow.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/zha/test_config_flow.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/zha/test_helpers.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/zha/test_helpers.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/zha/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/zha/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/zha/test_websocket_api.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/zha/test_websocket_api.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/zwave_js/test_binary_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/zwave_js/test_binary_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/zwave_js/test_climate.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/zwave_js/test_climate.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/zwave_js/test_discovery.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/zwave_js/test_discovery.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/zwave_js/test_init.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/zwave_js/test_init.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/components/zwave_js/test_sensor.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/components/zwave_js/test_sensor.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/helpers/template/test_context.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/helpers/template/test_context.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/test_config_entries.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/test_config_entries.py"
+    }
+  ],
+  "unresolved_file_count": 138,
+  "unresolved_files": [
+    "homeassistant/components/airvisual_pro/entity.py",
+    "homeassistant/components/airvisual_pro/sensor.py",
+    "homeassistant/components/asuswrt/const.py",
+    "homeassistant/components/asuswrt/helpers.py",
+    "homeassistant/components/asuswrt/sensor.py",
+    "homeassistant/components/calendar/helper.py",
+    "homeassistant/components/daikin/config_flow.py",
+    "homeassistant/components/dynalite/config_flow.py",
+    "homeassistant/components/dynalite/panel.py",
+    "homeassistant/components/dynalite/services.py",
+    "homeassistant/components/emby/config_flow.py",
+    "homeassistant/components/esphome/assist_satellite.py",
+    "homeassistant/components/esphome/ffmpeg_proxy.py",
+    "homeassistant/components/esphome/media_player.py",
+    "homeassistant/components/growatt_server/coordinator.py",
+    "homeassistant/components/hassio/const.py",
+    "homeassistant/components/hassio/coordinator.py",
+    "homeassistant/components/hassio/discovery.py",
+    "homeassistant/components/hassio/repairs.py",
+    "homeassistant/components/hassio/websocket_api.py",
+    "homeassistant/components/homekit/accessories.py",
+    "homeassistant/components/homekit/const.py",
+    "homeassistant/components/homekit/logbook.py",
+    "homeassistant/components/homekit/type_media_players.py",
+    "homeassistant/components/homekit/type_remotes.py",
+    "homeassistant/components/homematicip_cloud/binary_sensor.py",
+    "homeassistant/components/icloud/coordinator.py",
+    "homeassistant/components/lametric/notify.py",
+    "homeassistant/components/lametric/services.py",
+    "homeassistant/components/lektrico/sensor.py",
+    "homeassistant/components/libresync/diagnostics.py",
+    "homeassistant/components/logbook/const.py",
+    "homeassistant/components/logbook/helpers.py",
+    "homeassistant/components/logbook/processor.py",
+    "homeassistant/components/lyngdorf/diagnostics.py",
+    "homeassistant/components/lyngdorf/media_player.py",
+    "homeassistant/components/lyngdorf/select.py",
+    "homeassistant/components/lyngdorf/sensor.py",
+    "homeassistant/components/marketplace/base.py",
+    "homeassistant/components/marketplace/const.py",
+    "homeassistant/components/marketplace/repairs.py",
+    "homeassistant/components/marketplace/repositories/base.py",
+    "homeassistant/components/marketplace/repositories/integration.py",
+    "homeassistant/components/marketplace/repositories/plugin.py",
+    "homeassistant/components/marketplace/utils/data.py",
+    "homeassistant/components/matter/const.py",
+    "homeassistant/components/matter/discovery.py",
+    "homeassistant/components/matter/event.py",
+    "homeassistant/components/matter/models.py",
+    "homeassistant/components/matter/semantic_tags.py",
+    "homeassistant/components/matter/services.py",
+    "homeassistant/components/matter/switch.py",
+    "homeassistant/components/mqtt_eventstream/__init__.py",
+    "homeassistant/components/myuplink/coordinator.py",
+    "homeassistant/components/myuplink/select.py",
+    "homeassistant/components/netatmo/coordinator.py",
+    "homeassistant/components/nmap_tracker/config_flow.py",
+    "homeassistant/components/onvif/config_flow.py",
+    "homeassistant/components/openai_conversation/config_flow.py",
+    "homeassistant/components/openai_conversation/const.py",
+    "homeassistant/components/openai_conversation/entity.py",
+    "homeassistant/components/proxmoxve/coordinator.py",
+    "homeassistant/components/proxmoxve/entity.py",
+    "homeassistant/components/proxmoxve/sensor.py",
+    "homeassistant/components/rainbird/calendar.py",
+    "homeassistant/components/recorder/core.py",
+    "homeassistant/components/skoda/binary_sensor.py",
+    "homeassistant/components/sun/condition.py",
+    "homeassistant/components/sun/entity.py",
+    "homeassistant/components/sun/trigger.py",
+    "homeassistant/components/system_bridge/binary_sensor.py",
+    "homeassistant/components/system_bridge/coordinator.py",
+    "homeassistant/components/system_bridge/sensor.py",
+    "homeassistant/components/tankerkoenig/binary_sensor.py",
+    "homeassistant/components/telegram_bot/bot.py",
+    "homeassistant/components/telegram_bot/broadcast.py",
+    "homeassistant/components/telegram_bot/config_flow.py",
+    "homeassistant/components/telegram_bot/polling.py",
+    "homeassistant/components/telegram_bot/webhooks.py",
+    "homeassistant/components/template/coordinator.py",
+    "homeassistant/components/teslemetry/binary_sensor.py",
+    "homeassistant/components/teslemetry/const.py",
+    "homeassistant/components/teslemetry/sensor.py",
+    "homeassistant/components/tessie/cover.py",
+    "homeassistant/components/tessie/entity.py",
+    "homeassistant/components/tessie/helpers.py",
+    "homeassistant/components/tessie/lock.py",
+    "homeassistant/components/tuya/const.py",
+    "homeassistant/components/tuya/sensor.py",
+    "homeassistant/components/usb/__init__.py",
+    "homeassistant/components/utility_meter/sensor.py",
+    "homeassistant/components/vesync/coordinator.py",
+    "homeassistant/components/vesync/sensor.py",
+    "homeassistant/components/vicare/switch.py",
+    "homeassistant/components/vlc_telnet/media_player.py",
+    "homeassistant/components/watergate/binary_sensor.py",
+    "homeassistant/components/watergate/coordinator.py",
+    "homeassistant/components/watergate/diagnostics.py",
+    "homeassistant/components/watergate/number.py",
+    "homeassistant/components/watergate/sensor.py",
+    "homeassistant/components/watergate/switch.py",
+    "homeassistant/components/watergate/valve.py",
+    "homeassistant/components/zha/config_flow.py",
+    "homeassistant/components/zha/helpers.py",
+    "homeassistant/components/zha/websocket_api.py",
+    "homeassistant/components/zwave_js/binary_sensor.py",
+    "homeassistant/components/zwave_js/button.py",
+    "homeassistant/components/zwave_js/cover.py",
+    "homeassistant/components/zwave_js/discovery.py",
+    "homeassistant/components/zwave_js/discovery_data_template.py",
+    "homeassistant/components/zwave_js/entity.py",
+    "homeassistant/components/zwave_js/event.py",
+    "homeassistant/components/zwave_js/fan.py",
+    "homeassistant/components/zwave_js/humidifier.py",
+    "homeassistant/components/zwave_js/light.py",
+    "homeassistant/components/zwave_js/lock.py",
+    "homeassistant/components/zwave_js/models.py",
+    "homeassistant/components/zwave_js/number.py",
+    "homeassistant/components/zwave_js/select.py",
+    "homeassistant/components/zwave_js/sensor.py",
+    "homeassistant/components/zwave_js/siren.py",
+    "homeassistant/components/zwave_js/switch.py",
+    "homeassistant/config_entries.py",
+    "homeassistant/const.py",
+    "homeassistant/core.py",
+    "homeassistant/helpers/llm.py",
+    "homeassistant/helpers/template/context.py",
+    "tests/components/asuswrt/conftest.py",
+    "tests/components/dynalite/common.py",
+    "tests/components/honeywell/conftest.py",
+    "tests/components/logbook/common.py",
+    "tests/components/lyngdorf/conftest.py",
+    "tests/components/matter/common.py",
+    "tests/components/myuplink/conftest.py",
+    "tests/components/onvif/__init__.py",
+    "tests/components/openai_conversation/conftest.py",
+    "tests/components/proxmoxve/conftest.py",
+    "tests/components/telegram_bot/conftest.py"
+  ]
+}
